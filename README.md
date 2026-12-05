@@ -84,6 +84,3 @@ These metrics help assess the model's ability to identify positive tsunami cases
 ## Important Note
 This project is developed for educational and portfolio purposes only. It is not an official tsunami early-warning system and must not be used for real-world emergency decisions.
 
-Machine Learning Enthusiast
-
-GitHub: [NadiaMohamed94](https://github.com/NadiaMohamed94
